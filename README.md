@@ -40,7 +40,7 @@ This project is written for a **bank's remittance product team** that needs to k
 ![Growth by country](reports/figures/04_country_growth.png)
 
 ## How to run
-Requires Python 3.10 or newer.
+Requires Python 3.11 or newer (tested on 3.12).
 
 ```bash
 python -m venv .venv
