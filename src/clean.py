@@ -183,8 +183,10 @@ def main():
     by_country = clean_country_file()
     check(national, by_country)
 
-    national.to_csv(OUT / "remittances_monthly.csv", index=False, date_format="%Y-%m")
-    by_country.to_csv(OUT / "cash_by_country.csv", index=False, date_format="%Y-%m")
+    # Same bytes on every OS, so a fresh clone rebuilds identical files.
+    csv_options = dict(index=False, date_format="%Y-%m", lineterminator="\n")
+    national.to_csv(OUT / "remittances_monthly.csv", **csv_options)
+    by_country.to_csv(OUT / "cash_by_country.csv", **csv_options)
     print(f"  remittances_monthly.csv: {len(national)} months, "
           f"{national['date'].min():%b %Y} to {national['date'].max():%b %Y}")
     print(f"  cash_by_country.csv:     {len(by_country)} rows, "
