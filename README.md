@@ -87,7 +87,7 @@ dashboard/         dashboard file and screenshots
 ```
 
 ## Authorship and assistance
-Built by **Janus Eli C. Maño**, BS Computer Science (Data Science), Adamson University.
+Built by **Janus Eli C. Maño**, BS Computer Science (Data Science).
 
 I used Claude (an AI assistant) to help write the cleaning code and draft the analysis. I chose the questions,
 ran every step myself, checked each finding against the data, and can explain every line of the code.
